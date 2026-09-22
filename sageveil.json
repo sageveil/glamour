@@ -6,7 +6,7 @@
     "margin": 2
   },
   "block_quote": {
-    "color": "#A69966",
+    "color": "#A09360",
     "italic": true,
     "indent": 2
   },
@@ -43,11 +43,11 @@
     "crossed_out": true
   },
   "emph": {
-    "color": "#A69966",
+    "color": "#A09360",
     "italic": true
   },
   "strong": {
-    "color": "#C6B67E",
+    "color": "#BCAE76",
     "bold": true
   },
   "hr": {
@@ -59,21 +59,21 @@
   },
   "enumeration": {
     "block_prefix": ". ",
-    "color": "#7F9476"
+    "color": "#7C9173"
   },
   "task": {
     "ticked": "[✓] ",
     "unticked": "[ ] "
   },
   "link": {
-    "color": "#9AAB90",
+    "color": "#94A58A",
     "underline": true
   },
   "link_text": {
     "color": "#876f7f"
   },
   "image": {
-    "color": "#9AAB90",
+    "color": "#94A58A",
     "underline": true
   },
   "image_text": {
@@ -81,8 +81,8 @@
     "format": "Image: {{.text}} →"
   },
   "code": {
-    "color": "#9C9F7F",
-    "background_color": "#1C211E",
+    "color": "#959878",
+    "background_color": "#181D1A",
     "prefix": " ",
     "suffix": " "
   },
@@ -119,19 +119,19 @@
         "color": "#9A6B6B"
       },
       "punctuation": {
-        "color": "#A69966"
+        "color": "#A09360"
       },
       "name": {
         "color": "#c3cdc0"
       },
       "name_builtin": {
-        "color": "#7F9476"
+        "color": "#7C9173"
       },
       "name_tag": {
         "color": "#876f7f"
       },
       "name_attribute": {
-        "color": "#959C70"
+        "color": "#90976B"
       },
       "name_class": {
         "color": "#A39DAC",
@@ -139,48 +139,48 @@
         "bold": true
       },
       "name_constant": {
-        "color": "#A69966"
+        "color": "#A09360"
       },
       "name_decorator": {
-        "color": "#7F9476"
+        "color": "#7C9173"
       },
       "name_exception": {
         "color": "#9A6B6B"
       },
       "name_function": {
-        "color": "#959C70"
+        "color": "#90976B"
       },
       "name_other": {},
       "literal": {},
       "literal_number": {
-        "color": "#7F9476"
+        "color": "#7C9173"
       },
       "literal_date": {},
       "literal_string": {
-        "color": "#959C70"
+        "color": "#90976B"
       },
       "literal_string_escape": {
-        "color": "#9AAB90"
+        "color": "#94A58A"
       },
       "generic_deleted": {
         "color": "#9A6B6B"
       },
       "generic_emph": {
-        "color": "#A69966",
+        "color": "#A09360",
         "italic": true
       },
       "generic_inserted": {
-        "color": "#959C70"
+        "color": "#90976B"
       },
       "generic_strong": {
-        "color": "#C6B67E",
+        "color": "#BCAE76",
         "bold": true
       },
       "generic_subheading": {
         "color": "#8A8493"
       },
       "background": {
-        "background_color": "#1C211E"
+        "background_color": "#181D1A"
       }
     }
   },
