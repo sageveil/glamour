@@ -2,22 +2,22 @@
   "document": {
     "block_prefix": "\n",
     "block_suffix": "\n",
-    "color": "#c3cdc0",
+    "color": "#A8AFA6",
     "margin": 2
   },
   "block_quote": {
-    "color": "#A09360",
+    "color": "#8A928B",
     "italic": true,
     "indent": 2
   },
   "paragraph": {},
   "list": {
-    "color": "#c3cdc0",
+    "color": "#A8AFA6",
     "level_indent": 2
   },
   "heading": {
     "block_suffix": "\n",
-    "color": "#A39DAC",
+    "color": "#BCAE76",
     "bold": true
   },
   "h1": {
@@ -43,11 +43,9 @@
     "crossed_out": true
   },
   "emph": {
-    "color": "#A09360",
     "italic": true
   },
   "strong": {
-    "color": "#BCAE76",
     "bold": true
   },
   "hr": {
@@ -59,125 +57,121 @@
   },
   "enumeration": {
     "block_prefix": ". ",
-    "color": "#7C9173"
+    "color": "#7F8660"
   },
   "task": {
     "ticked": "[✓] ",
     "unticked": "[ ] "
   },
   "link": {
-    "color": "#94A58A",
+    "color": "#6F7B6F",
     "underline": true
   },
   "link_text": {
-    "color": "#876f7f"
+    "color": "#7F8660"
   },
   "image": {
-    "color": "#94A58A",
+    "color": "#6F7B6F",
     "underline": true
   },
   "image_text": {
-    "color": "#876f7f",
+    "color": "#7F8660",
     "format": "Image: {{.text}} →"
   },
   "code": {
-    "color": "#959878",
+    "color": "#838A6B",
     "background_color": "#181D1A",
     "prefix": " ",
     "suffix": " "
   },
   "code_block": {
-    "color": "#8A928B",
+    "color": "#A8AFA6",
     "margin": 2,
     "chroma": {
       "text": {
-        "color": "#c3cdc0"
+        "color": "#A8AFA6"
       },
       "error": {
-        "color": "#c3cdc0",
-        "background_color": "#9A6B6B"
+        "color": "#0F120F",
+        "background_color": "#A07868"
       },
       "comment": {
         "color": "#6F7B6F"
       },
       "comment_preproc": {
-        "color": "#876f7f"
+        "color": "#927D8F"
       },
       "keyword": {
-        "color": "#947e8d"
+        "color": "#927D8F"
       },
       "keyword_reserved": {
-        "color": "#947e8d"
+        "color": "#927D8F"
       },
       "keyword_namespace": {
-        "color": "#876f7f"
+        "color": "#927D8F"
       },
       "keyword_type": {
-        "color": "#8A8493"
+        "color": "#8A928B"
       },
       "operator": {
-        "color": "#9A6B6B"
+        "color": "#A8AFA6"
       },
       "punctuation": {
-        "color": "#A09360"
+        "color": "#8A928B"
       },
       "name": {
-        "color": "#c3cdc0"
+        "color": "#A8AFA6"
       },
       "name_builtin": {
-        "color": "#7C9173"
+        "color": "#7F8660"
       },
       "name_tag": {
-        "color": "#876f7f"
+        "color": "#838A6B"
       },
       "name_attribute": {
-        "color": "#90976B"
+        "color": "#998498"
       },
       "name_class": {
-        "color": "#A39DAC",
-        "underline": true,
-        "bold": true
+        "color": "#8A928B"
       },
       "name_constant": {
-        "color": "#A09360"
+        "color": "#9D8B73"
       },
       "name_decorator": {
-        "color": "#7C9173"
+        "color": "#998498"
       },
       "name_exception": {
-        "color": "#9A6B6B"
+        "color": "#A07868"
       },
       "name_function": {
-        "color": "#90976B"
+        "color": "#7F8660"
       },
       "name_other": {},
       "literal": {},
       "literal_number": {
-        "color": "#7C9173"
+        "color": "#9D8B73"
       },
       "literal_date": {},
       "literal_string": {
-        "color": "#90976B"
+        "color": "#A09360"
       },
       "literal_string_escape": {
-        "color": "#94A58A"
+        "color": "#998498"
       },
       "generic_deleted": {
-        "color": "#9A6B6B"
+        "color": "#A07868"
       },
       "generic_emph": {
-        "color": "#A09360",
         "italic": true
       },
       "generic_inserted": {
-        "color": "#90976B"
+        "color": "#7F8660"
       },
       "generic_strong": {
-        "color": "#BCAE76",
         "bold": true
       },
       "generic_subheading": {
-        "color": "#8A8493"
+        "color": "#9D8B73"
       },
       "background": {
         "background_color": "#181D1A"
